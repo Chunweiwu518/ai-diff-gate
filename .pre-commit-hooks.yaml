@@ -1,0 +1,8 @@
+- id: ai-diff-gate
+  name: ai-diff-gate
+  description: 擋下 AI 產出的程式碼常見的地雷（吞掉的例外、寫死的金鑰、沒測試的新函式、殘留的除錯碼）
+  entry: ai-diff-gate
+  language: python
+  pass_filenames: false
+  always_run: true
+  stages: [pre-commit]
